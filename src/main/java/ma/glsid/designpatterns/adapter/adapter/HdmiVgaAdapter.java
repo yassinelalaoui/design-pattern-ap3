@@ -5,12 +5,12 @@ import java.util.Objects;
 import ma.glsid.designpatterns.adapter.contract.HDMI;
 import ma.glsid.designpatterns.adapter.contract.VGA;
 
-/** Adaptateur objet : présente VGA à l’ordinateur et délègue vers HDMI. */
+/** Adapts VGA for the computer and delegates to HDMI. */
 public final class HdmiVgaAdapter implements VGA {
     private final HDMI hdmiDevice;
 
     public HdmiVgaAdapter(HDMI hdmiDevice) {
-        this.hdmiDevice = Objects.requireNonNull(hdmiDevice, "Le périphérique HDMI est obligatoire.");
+        this.hdmiDevice = Objects.requireNonNull(hdmiDevice, "The HDMI device is required.");
     }
 
     @Override
